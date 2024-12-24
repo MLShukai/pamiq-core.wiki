@@ -1,9 +1,9 @@
-# 🚀 Welcome to the pamiq-core wiki📝❗
+# 🚀 Welcome to the pamiq-core wiki 📝
 
 ここでは **pamiq-core** を開発するための情報をまとめていきます。
 
-## Table of contents
+## 📑 Table of contents
 
-- [[開発のフロー]]
-- [[Git ブランチの運用]]
-- [[リリース管理]]
+- 📋 [[開発のフロー]]
+- 🌲 [[Git ブランチの運用]]
+- 📦 [[リリース管理]]
