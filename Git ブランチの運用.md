@@ -1,4 +1,4 @@
-# 🌲 　 Git ブランチの運用
+# 🌲 Git ブランチの運用
 
 [Git-Flow](https://nvie.com/posts/a-successful-git-branching-model/)を参考に、今回のプロジェクトに運用しやすい形にしています。
 
