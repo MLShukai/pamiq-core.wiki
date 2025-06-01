@@ -12,7 +12,7 @@
 - 常に最新の状態としておく。
 - `feature/*`、`fix/*`ブランチの変更を統合
 
-### 🚀 　 released
+### 🚀 　 stable
 
 - リリース後の安定版のソースを管理するブランチ
 - `release/*`もしくは`hotfix/*`ブランチからのマージ時にタグを発行
@@ -65,7 +65,7 @@
 ### 🚑 hotfix
 
 - 緊急バグ修正用のブランチ
-- **`released`から分岐し、`released`にマージ**
+- **`stable`から分岐し、`released`にマージ**
 - 修正後、パッチバージョンを更新（1.1.0 → 1.1.1）
 
 ## 🔄 ブランチの流れ
@@ -73,7 +73,7 @@
 ```mermaid
 gitGraph
     commit
-    branch released order: 2
+    branch stable order: 2
     checkout main
     commit
     branch "feature/#123/time-module" order: 4
@@ -90,15 +90,15 @@ gitGraph
     branch "release/1.0" order: 2
     checkout "release/1.0"
     commit
-    checkout released
+    checkout stable
     merge "release/1.0" tag: "1.0.0"
     checkout main
-    merge released
-    checkout released
+    merge stable
+    checkout stable
     branch "hotfix/20230302/value-error" order: 1
     commit
-    checkout released
+    checkout stable
     merge "hotfix/20230302/value-error" tag: "1.0.1"
     checkout main
-    merge released
+    merge stable
 ```
